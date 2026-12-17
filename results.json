@@ -1,0 +1,89 @@
+{
+  "org": "floo-org",
+  "app": "burst-bench",
+  "size": "small (1 vCPU, 512 MiB)",
+  "keep_warm_s": 0,
+  "rate_per_s_usd": 1.4583333333333333e-05,
+  "modes": {
+    "blocked": {
+      "create_wall_s": 1.219,
+      "fetch_example": {
+        "wall_s": 6.206,
+        "cli_rc": 0,
+        "stdout": "FAIL URLError: <urlopen error [Errno -3] Temporary failure in name resolution> after 5.060s",
+        "stderr": "",
+        "exit_code": 0
+      },
+      "fetch_pypi": {
+        "wall_s": 5.492,
+        "cli_rc": 0,
+        "stdout": "FAIL URLError: <urlopen error [Errno -3] Temporary failure in name resolution> after 5.017s",
+        "stderr": "",
+        "exit_code": 0
+      },
+      "local_compute": {
+        "wall_s": 0.772,
+        "cli_rc": 0,
+        "stdout": "4999950000",
+        "stderr": "",
+        "exit_code": 0
+      },
+      "terminate_wall_s": 0.839,
+      "terminate_rc": 0
+    },
+    "allow_example": {
+      "create_wall_s": 0.655,
+      "fetch_example": {
+        "wall_s": 0.943,
+        "cli_rc": 0,
+        "stdout": "OK 200 577 bytes in 0.097s",
+        "stderr": "",
+        "exit_code": 0
+      },
+      "fetch_pypi": {
+        "wall_s": 0.852,
+        "cli_rc": 0,
+        "stdout": "FAIL URLError: <urlopen error [Errno -2] Name or service not known> after 0.041s",
+        "stderr": "",
+        "exit_code": 0
+      },
+      "local_compute": {
+        "wall_s": 0.482,
+        "cli_rc": 0,
+        "stdout": "4999950000",
+        "stderr": "",
+        "exit_code": 0
+      },
+      "terminate_wall_s": 0.778,
+      "terminate_rc": 0
+    },
+    "open": {
+      "create_wall_s": 0.732,
+      "fetch_example": {
+        "wall_s": 0.948,
+        "cli_rc": 0,
+        "stdout": "OK 200 577 bytes in 0.089s",
+        "stderr": "",
+        "exit_code": 0
+      },
+      "fetch_pypi": {
+        "wall_s": 0.503,
+        "cli_rc": 0,
+        "stdout": "OK 200 27996 bytes in 0.056s",
+        "stderr": "",
+        "exit_code": 0
+      },
+      "local_compute": {
+        "wall_s": 0.553,
+        "cli_rc": 0,
+        "stdout": "4999950000",
+        "stderr": "",
+        "exit_code": 0
+      },
+      "terminate_wall_s": 0.471,
+      "terminate_rc": 0
+    }
+  },
+  "billed_exec_wall_s": 16.751,
+  "modeled_cost_usd": 0.000244
+}
